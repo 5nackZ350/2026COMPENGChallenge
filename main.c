@@ -22,7 +22,7 @@ void decryptLayer2(char *text, const char *key) {
     }
 }
 int main(void) {
-    char ciphertext[] = "Lwsz bqexhgj ijpokou";
+    char ciphertext[] = "Gcbfqa jejej cndq";
     int shiftKey1 = 99;
     char vigenereKey2[] = "wrongkey";
 
